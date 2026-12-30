@@ -29,7 +29,7 @@ on:
         default: 9999
         type: number
   schedule:
-    - cron: '0 18 * * 0'
+    # - cron: '0 18 * * 0'
 
 concurrency:
   group: droidspaces-rootfs-all-wayland
